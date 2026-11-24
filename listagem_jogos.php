@@ -200,7 +200,6 @@ if (!empty($params)) {
             <a href="jogo.php">
             <img class="jogo-card" src="<?php echo htmlspecialchars($row['imagem_capa']); ?>"
                 alt="Capa" class="table-thumbnail" loading="lazy">
-            <span class="preco">preço: R$00,00 </span>
             </a>
             <?php else: ?>
                 <div class="no-image">Sem<br>capa</div>

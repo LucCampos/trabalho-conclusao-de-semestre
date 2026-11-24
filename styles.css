@@ -338,9 +338,12 @@ textarea {
 }
 
 .secao-jogo {
+    display: block;
     padding-left: 20px;
     background-color: rgba(0, 0, 0, 0.4);
     padding-bottom: 60px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
 }
 
 .menu-card-icon  { font-size: 2.2rem; margin-bottom: .75rem; font-size: 5rem;}

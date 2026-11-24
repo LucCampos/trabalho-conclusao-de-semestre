@@ -18,7 +18,7 @@
 
 
 <section class="secao-jogo">
-    <section>
+    <div>
     <h1 style="color: white;">Jogo tal</h1>
     <iframe class="video-youtube" width="560" height="315"
         src="https://www.youtube.com/embed/eqUFcr1mI3Y"
@@ -26,11 +26,21 @@
         allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-In-picture"
         allowfullscreen>
     </iframe>
+    <section class="secao-preco">
+    <div>
+        <p>Preço: R$10,00</p>
+    </div>
+    <div>
+        <button>Comprar</button>
+    </div>
     </section>
 
-    <section class="jogo-descricao">
-        <p>teste</p>
-    </section>
+    </div>
+
+    <div class="jogo-descricao">
+        <p>Desenvolvido por: Roberto</p>
+        <p>Descrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatória</p>
+    </div>
 </section>
 
 </div>
