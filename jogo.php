@@ -19,26 +19,27 @@
 
 <section class="secao-jogo">
     <div>
-    <h1 style="color: white;">Jogo tal</h1>
+    <h1 style="color: white;">Jogo tal <small>desenvolvido por Roberto</small></h1>
     <iframe class="video-youtube" width="560" height="315"
         src="https://www.youtube.com/embed/eqUFcr1mI3Y"
         frameborder="0"
         allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-In-picture"
         allowfullscreen>
     </iframe>
-    <section class="secao-preco">
+    
+    <section class="teste">
     <div>
         <p>Preço: R$10,00</p>
     </div>
     <div>
-        <button>Comprar</button>
+        <button class="buy-button">Comprar</button>
     </div>
+
     </section>
 
     </div>
 
-    <div class="jogo-descricao">
-        <p>Desenvolvido por: Roberto</p>
+    <div class="jogo-descricao"><br><br><br>
         <p>Descrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatória</p>
     </div>
 </section>

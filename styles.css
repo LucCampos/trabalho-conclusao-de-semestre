@@ -622,12 +622,24 @@ td.empty-cell {
 }
 
 .preco:hover {
-    transform: transfo;
+
+}
+
+.buy-button {
+    text-align: right;
+    margin-left: 230px;
+}
+
+.teste {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
 }
 
 .jogo-descricao {
     color: white;
-    text-align: right;
+    text-align: justify;
+    margin-left: 30px;
+    margin-right: 30px;
 }
 /* -----------------------------------------------
    15. UTILITÁRIOS
