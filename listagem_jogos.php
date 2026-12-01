@@ -132,7 +132,7 @@ if (!empty($params)) {
         <h2>🕹️Catálogo de jogos</h2>
         <div class="header-actions">
             <a href="index.php" class="btn-back">⬅ Voltar ao Menu</a>
-            <a href="cadastro_musica.php" class="btn-primary">➕ Nova Música</a>
+            <a href="cadastro_musica.php" class="btn-primary">➕ Novo Jogo</a>
         </div>
     </div>
 
@@ -197,8 +197,10 @@ if (!empty($params)) {
         <?php while ($row = $musicas->fetch_assoc()):?>
     
         <?php if ($row['imagem_capa']): ?>
+            <a href="jogo.php">
             <img class="jogo-card" src="<?php echo htmlspecialchars($row['imagem_capa']); ?>"
                 alt="Capa" class="table-thumbnail" loading="lazy">
+            </a>
             <?php else: ?>
                 <div class="no-image">Sem<br>capa</div>
             <?php endif; ?>
