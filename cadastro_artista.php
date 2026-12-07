@@ -145,7 +145,7 @@ $artistas = $conn->query("SELECT * FROM artistas ORDER BY nome");
 <div class="container">
 
     <div class="page-header-bar">
-        <h2><?php echo $artista ? '✏️ Editar Artista' : '🎤 Novo Artista'; ?></h2>
+        <h2><?php echo $artista ? '✏️ Editar Artista' : 'Nova empresa'; ?></h2>
         <div class="header-actions">
             <a href="index.php" class="btn-back">⬅ Voltar ao Menu</a>
         </div>
