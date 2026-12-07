@@ -641,6 +641,12 @@ td.empty-cell {
     margin-left: 30px;
     margin-right: 30px;
 }
+
+.preco {
+    color: white;
+    padding-left: 50px;
+}
+
 /* -----------------------------------------------
    15. UTILITÁRIOS
 ----------------------------------------------- */
