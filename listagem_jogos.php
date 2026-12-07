@@ -132,7 +132,7 @@ if (!empty($params)) {
         <h2>🕹️Catálogo de jogos</h2>
         <div class="header-actions">
             <a href="index.php" class="btn-back">⬅ Voltar ao Menu</a>
-            <a href="cadastro_musica.php" class="btn-primary">➕ Novo Jogo</a>
+            <a href="cadastro_jogo.php" class="btn-primary">➕ Novo Jogo</a>
         </div>
     </div>
 
@@ -146,13 +146,13 @@ if (!empty($params)) {
             <div class="filter-group">
                 <div class="filter-item">
                     <label for="busca" style="color: white;">Busca geral</label>
-                    <input type="text" name="busca" id="busca"
+                    <input style="color: black;" type="text" name="busca" id="busca"
                            value="<?php echo htmlspecialchars($_GET['busca'] ?? ''); ?>"
                            placeholder="Título, álbum ou artista…">
                 </div>
                 <div class="filter-item">
                     <label for="artista" style="color: white;">Empresa</label>
-                    <select name="artista" id="artista">
+                    <select style="color: black;" name="artista" id="artista">
                         <option value="">Todos as empresas</option>
                         <?php while ($a = $artistas->fetch_assoc()): ?>
                             <option value="<?php echo $a['id']; ?>"
@@ -164,8 +164,8 @@ if (!empty($params)) {
                 </div>
                 <div class="filter-item">
                     <label for="genero" style="color: white;">Gênero</label>
-                    <select name="genero" id="genero">
-                        <option value="" style="color: white;">Todos os gêneros</option>
+                    <select style="color: black;" name="genero" id="genero">
+                        <option value="">Todos os gêneros</option>
                         <?php while ($g = $generos->fetch_assoc()): ?>
                             <option value="<?php echo htmlspecialchars($g['genero']); ?>"
                                 <?php echo (isset($_GET['genero']) && $_GET['genero'] == $g['genero']) ? 'selected' : ''; ?>>
@@ -178,7 +178,7 @@ if (!empty($params)) {
             <div class="filter-actions">
                 <button type="submit" class="btn-primary">🔍 Filtrar</button>
                 <?php if (!empty($_GET)): ?>
-                    <a href="listagem_musicas.php" class="btn-back">✖ Limpar</a>
+                    <a href="listagem_jogos.php" class="btn-back">✖ Limpar</a>
                 <?php endif; ?>
             </div>
         </form>
@@ -207,7 +207,7 @@ if (!empty($params)) {
             <?php endwhile; ?>
 
             <?php else: ?>
-                <?php echo !empty($_GET) ? 'Nenhum jogo encontrado com esses filtros.' : 'Nenhum jogo cadastrado ainda.'; ?>
+                <?php echo !empty($_GET) ? '<p style="color: white;">Nenhum jogo encontrado com esses filtros.</p>' : '<p style="color: white;">Nenhum jogo cadastrado ainda.</p>'; ?>
             <?php endif; ?>
     </div>
 

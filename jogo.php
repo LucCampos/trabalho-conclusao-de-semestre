@@ -106,7 +106,7 @@ $videoId = getYoutubeVideoId($jogo['youtube_link'] ?? '');
     <section class="secao-jogo">
         <div>
             <h1 class="titulo-jogo"><?php echo htmlspecialchars($jogo['titulo']); ?></h1>
-            <small>Desenvolvido por <?php echo htmlspecialchars($jogo['artista_nome']); ?></small>
+            <small class="desenvolvedor">Desenvolvido por <?php echo htmlspecialchars($jogo['artista_nome']); ?></small>
             
             <?php if (!empty($videoId)): ?>
                 <iframe class="video-youtube" width="560" height="315"
