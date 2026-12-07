@@ -75,7 +75,7 @@ label {
     margin-bottom: .4rem;
     font-size: .9rem;
     font-weight: 600;
-    color: vzzzzar(--primary);
+    color: var(--primary);
 }
 
 input[type="text"],
@@ -630,7 +630,7 @@ td.empty-cell {
 
 .buy-button {
     text-align: right;
-    margin-left: 166px;
+    margin-left: -130px;
     padding-left: 25px;
     padding-right: 25px;
     padding-bottom: 6px;
@@ -639,6 +639,8 @@ td.empty-cell {
     text-decoration: none;
     background-color: var(--new-red);
     color: white;
+    font-size: 1.2rem;
+    border-radius: 6px;
 }
 
 .buy-button:hover {
@@ -653,17 +655,23 @@ td.empty-cell {
     padding-bottom: 10px;
 }
 
+.desenvolvedor {
+    font-size: 0.9rem;
+    margin-bottom: 30px;
+    padding-bottom: 5px;
+}
+
 .jogo-descricao {
     color: white;
     text-align: left;
     margin-left: 15px;
-    margin-top: 25px;
+    margin-top: 60px;
 }
 
 .preco {
     color: white;
     margin-left: 10px;
-    font-size: 1.15rem;
+    font-size: 1.4rem;
 }
 
 /* -----------------------------------------------
