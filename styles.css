@@ -1,5 +1,5 @@
 /* =============================================
-   SISTEMA MUSICAL — Folha de Estilos Principal
+   CATÁLOGO DE JOGOS — Folha de Estilos Principal
    =============================================
    Este arquivo cresce ao longo do roteiro. A cada
    etapa acrescentamos só o CSS da tela que acabamos
@@ -539,6 +539,11 @@ small {
 .current-image small {
     margin: 0;
     color: white;
+}
+
+.teste-container {
+    display: flex;
+    gap: 16px;
 }
 
 /* -----------------------------------------------

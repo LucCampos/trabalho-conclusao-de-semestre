@@ -1,27 +1,10 @@
 <?php
-/*
- * =============================================
- * ARQUIVO: listagem_musicas.php
- * FUNÇÃO: Biblioteca Musical — listar e filtrar
- * =============================================
- *
- * Exibe todas as músicas com filtros por:
- *   - Busca geral (título, álbum, artista)
- *   - Artista específico
- *   - Gênero musical
- *
- * O botão "Assistir" abre o YouTube em nova aba.
- */
 include('valida_sessao.php');
 include('conexao.php');
 
-// Inicialização das variáveis
 $mensagem = null;
 $tipo_msg = null;
 
-// -----------------------------------------------
-// FUNÇÃO: Extrair ID do vídeo do YouTube
-// -----------------------------------------------
 function getYoutubeVideoId(string $url) {
     $patterns = [
         '/youtube\.com\/watch\?v=([^\&\?\/]+)/',
@@ -35,50 +18,37 @@ function getYoutubeVideoId(string $url) {
     return "";
 }
 
-
-// -----------------------------------------------
-// MONTAGEM DOS FILTROS DINÂMICOS
-// -----------------------------------------------
-// Iniciamos com "1=1" (sempre verdadeiro) para poder
-// concatenar ANDs sem precisar verificar se é o primeiro filtro.
 $where  = "1=1";
 $params = [];
 $types  = "";
 
 if (!empty($_GET['artista'])) {
     $where   .= " AND a.id = ?";
-    $params[] = intval($_GET['artista']); // intval() → garante inteiro (segurança)
+    $params[] = intval($_GET['artista']);
     $types   .= "i";
 }
 
 if (!empty($_GET['genero'])) {
-    $where   .= " AND m.genero LIKE ?";
-    $params[] = "%" . $_GET['genero'] . "%"; // % = qualquer texto antes/depois
+    $where   .= " AND j.genero LIKE ?";
+    $params[] = "%" . $_GET['genero'] . "%";
     $types   .= "s";
 }
 
 if (!empty($_GET['busca'])) {
-    // OR: busca em múltiplos campos ao mesmo tempo
-    $where   .= " AND (m.titulo LIKE ? OR m.album LIKE ? OR a.nome LIKE ?)";
+    $where   .= " AND (j.titulo LIKE ? OR j.album LIKE ? OR a.nome LIKE ?)";
     $busca    = "%" . $_GET['busca'] . "%";
-    $params[] = $busca; // para m.titulo
-    $params[] = $busca; // para m.album
-    $params[] = $busca; // para a.nome
+    $params[] = $busca;
+    $params[] = $busca;
+    $params[] = $busca;
     $types   .= "sss";
 }
 
-
-// Carrega os selects de filtro
 $artistas = $conn->query("SELECT id, nome FROM artistas ORDER BY nome");
-$generos  = $conn->query("SELECT DISTINCT genero FROM musicas WHERE genero != '' ORDER BY genero");
+$generos  = $conn->query("SELECT DISTINCT genero FROM jogos WHERE genero != '' ORDER BY genero");
 
-
-// -----------------------------------------------
-// DELETE
-// -----------------------------------------------
 if (isset($_GET['delete_id'])) {
     $id   = intval($_GET['delete_id']);
-    $stmt = $conn->prepare("SELECT imagem_capa FROM musicas WHERE id = ?");
+    $stmt = $conn->prepare("SELECT imagem_capa FROM jogos WHERE id = ?");
     $stmt->bind_param("i", $id); $stmt->execute();
     $arq  = $stmt->get_result()->fetch_assoc();
     $stmt->close();
@@ -87,33 +57,26 @@ if (isset($_GET['delete_id'])) {
         unlink($arq['imagem_capa']);
     }
 
-    $stmt = $conn->prepare("DELETE FROM musicas WHERE id = ?");
+    $stmt = $conn->prepare("DELETE FROM jogos WHERE id = ?");
     $stmt->bind_param("i", $id);
     $tipo_msg = $stmt->execute() ? "success" : "error";
-    $mensagem = $tipo_msg === "success" ? "Música excluída!" : "Erro: " . $stmt->error;
+    $mensagem = $tipo_msg === "success" ? "Jogo excluído!" : "Erro: " . $stmt->error;
     $stmt->close();
 }
 
-
-// -----------------------------------------------
-// CONSULTA PRINCIPAL COM FILTROS
-// -----------------------------------------------
-// JOIN une a tabela musicas com artistas para buscar o nome do artista
-$sql = "SELECT m.*, a.nome AS artista_nome
-        FROM musicas m
-        JOIN artistas a ON m.artista_id = a.id
+$sql = "SELECT j.*, a.nome AS artista_nome
+        FROM jogos j
+        JOIN artistas a ON j.artista_id = a.id
         WHERE $where
-        ORDER BY a.nome, m.titulo";
+        ORDER BY a.nome, j.titulo";
 
 if (!empty($params)) {
-    // Com filtros → prepared statement
     $stmt = $conn->prepare($sql);
-    $stmt->bind_param($types, ...$params); // ... = spread operator (desempacota array)
+    $stmt->bind_param($types, ...$params);
     $stmt->execute();
-    $musicas = $stmt->get_result();
+    $jogos = $stmt->get_result();
 } else {
-    // Sem filtros → query simples
-    $musicas = $conn->query($sql);
+    $jogos = $conn->query($sql);
 }
 ?>
 <!DOCTYPE html>
@@ -121,26 +84,20 @@ if (!empty($params)) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>🕹️Catálogo de jogos</title>
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27><text y=%27.9em%27 font-size=%2790%27>🎵</text></svg>">
+    <title>🕹️ Catálogo de Jogos</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <div class="container">
 
     <div class="page-header-bar">
-        <h2>🕹️Catálogo de jogos</h2>
+        <h2>🕹️ Catálogo de Jogos</h2>
         <div class="header-actions">
             <a href="index.php" class="btn-back">⬅ Voltar ao Menu</a>
             <a href="cadastro_jogo.php" class="btn-primary">➕ Novo Jogo</a>
         </div>
     </div>
 
-    <!-- -----------------------------------------------
-         FILTROS
-         method="get" → filtros ficam na URL, permitindo
-         favoritar/compartilhar buscas específicas.
-    ----------------------------------------------- -->
     <div>
         <form method="get" class="filter-form">
             <div class="filter-group">
@@ -148,12 +105,12 @@ if (!empty($params)) {
                     <label for="busca" style="color: white;">Busca geral</label>
                     <input style="color: black;" type="text" name="busca" id="busca"
                            value="<?php echo htmlspecialchars($_GET['busca'] ?? ''); ?>"
-                           placeholder="Título, álbum ou artista…">
+                           placeholder="Título, preço ou empresa…">
                 </div>
                 <div class="filter-item">
                     <label for="artista" style="color: white;">Empresa</label>
                     <select style="color: black;" name="artista" id="artista">
-                        <option value="">Todos as empresas</option>
+                        <option value="">Todas as empresas</option>
                         <?php while ($a = $artistas->fetch_assoc()): ?>
                             <option value="<?php echo $a['id']; ?>"
                                 <?php echo (isset($_GET['artista']) && $_GET['artista'] == $a['id']) ? 'selected' : ''; ?>>
@@ -184,33 +141,27 @@ if (!empty($params)) {
         </form>
     </div>
 
-    <!-- Feedback de operações -->
     <?php if (isset($mensagem)): ?>
         <div class="message <?php echo $tipo_msg; ?>">
             <?php echo $tipo_msg === 'success' ? '✅' : '⚠️'; ?> <?php echo $mensagem; ?>
         </div>
     <?php endif; ?>
 
-    <!-- TABELA DOS JOGOS -->
     <div class="grid-jogos">
-        <?php if ($musicas->num_rows > 0): ?>
-        <?php while ($row = $musicas->fetch_assoc()):?>
-    
-        <?php if ($row['imagem_capa']): ?>
-            <a href="jogo.php?id=<?php echo $row['id']; ?>">
-            <img class="jogo-card" src="<?php echo htmlspecialchars($row['imagem_capa']); ?>"
-                alt="Capa" class="table-thumbnail" loading="lazy">
-            </a>
-            <?php else: ?>
-                <div class="no-image">Sem<br>capa</div>
-            <?php endif; ?>
+        <?php if ($jogos->num_rows > 0): ?>
+            <?php while ($row = $jogos->fetch_assoc()): ?>
+                <?php if ($row['imagem_capa']): ?>
+                    <a href="jogo.php?id=<?php echo $row['id']; ?>">
+                        <img class="jogo-card" src="<?php echo htmlspecialchars($row['imagem_capa']); ?>" alt="Capa" loading="lazy">
+                    </a>
+                <?php else: ?>
+                    <div class="no-image">Sem<br>capa</div>
+                <?php endif; ?>
             <?php endwhile; ?>
-
-            <?php else: ?>
-                <?php echo !empty($_GET) ? '<p style="color: white;">Nenhum jogo encontrado com esses filtros.</p>' : '<p style="color: white;">Nenhum jogo cadastrado ainda.</p>'; ?>
-            <?php endif; ?>
+        <?php else: ?>
+            <?php echo !empty($_GET) ? '<p style="color: white;">Nenhum jogo encontrado com esses filtros.</p>' : '<p style="color: white;">Nenhum jogo cadastrado ainda.</p>'; ?>
+        <?php endif; ?>
     </div>
-
 
 </div>
 </body>

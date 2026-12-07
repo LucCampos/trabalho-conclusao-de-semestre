@@ -93,25 +93,26 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
 
 
 // -----------------------------------------------
-// DELETE (igual à Etapa 8c)
+// DELETE 
 // -----------------------------------------------
 if (isset($_GET['delete_id'])) {                            
     $id = intval($_GET['delete_id']);
 
-    $chk = $conn->prepare("SELECT COUNT(*) AS total FROM musicas WHERE artista_id = ?");
+    // Alterado de 'musicas' para 'jogos'
+    $chk = $conn->prepare("SELECT COUNT(*) AS total FROM jogos WHERE artista_id = ?");
     $chk->bind_param("i", $id);
     $chk->execute();
     $total = $chk->get_result()->fetch_assoc()['total'];
     $chk->close();
 
     if ($total > 0) {
-        $mensagem = "Não é possível excluir: artista possui músicas cadastradas.";
+        $mensagem = "Não é possível excluir: empresa possui jogos cadastrados.";
         $class    = "error";
     } else {
         $stmt = $conn->prepare("DELETE FROM artistas WHERE id = ?");
         $stmt->bind_param("i", $id);
         $class    = $stmt->execute() ? "success" : "error";
-        $mensagem = $class === "success" ? "Artista excluído!" : "Erro: " . $stmt->error;
+        $mensagem = $class === "success" ? "Empresa excluída!" : "Erro: " . $stmt->error;
         $stmt->close();
     }
 }
@@ -161,6 +162,7 @@ $artistas = $conn->query("SELECT * FROM artistas ORDER BY nome");
         FORMULÁRIO DE CADASTRO / EDIÇÃO
         enctype="multipart/form-data" é obrigatório para envio de arquivos
     -->
+<div class="teste-container">
     <form method="post" action="" enctype="multipart/form-data">
 
         <input type="hidden" name="id" value="<?php echo $artista['id'] ?? ''; ?>">
@@ -264,6 +266,9 @@ $artistas = $conn->query("SELECT * FROM artistas ORDER BY nome");
             </tbody>
         </table>
     </div>
+</div>
+
+
 
 </div>
 </body>

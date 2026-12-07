@@ -9,7 +9,7 @@ if (isset($_GET['delete_id'])) {
     $del_id = intval($_GET['delete_id']);
 
     // 1. Busca o caminho da imagem para apagar o arquivo físico do servidor
-    $stmt = $conn->prepare("SELECT imagem_capa FROM musicas WHERE id = ?");
+    $stmt = $conn->prepare("SELECT imagem_capa FROM jogos WHERE id = ?");
     $stmt->bind_param("i", $del_id);
     $stmt->execute();
     $arq = $stmt->get_result()->fetch_assoc();
@@ -20,7 +20,7 @@ if (isset($_GET['delete_id'])) {
     }
 
     // 2. Exclui o registro do banco de dados
-    $stmt = $conn->prepare("DELETE FROM musicas WHERE id = ?");
+    $stmt = $conn->prepare("DELETE FROM jogos WHERE id = ?");
     $stmt->bind_param("i", $del_id);
     $sucesso = $stmt->execute();
     $stmt->close();
