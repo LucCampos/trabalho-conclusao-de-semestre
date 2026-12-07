@@ -674,6 +674,12 @@ td.empty-cell {
     font-size: 1.4rem;
 }
 
+.link-cadastro {
+    color: black;
+    text-decoration: none;
+    align-items: center;
+}
+
 /* -----------------------------------------------
    15. UTILITÁRIOS
 ----------------------------------------------- */

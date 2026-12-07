@@ -140,11 +140,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
             <button type="submit" class="btn-primary">Entrar</button>
         </form>
 
-        <!-- Dica visível apenas em ambiente de desenvolvimento -->
-        <div class="login-hint">
-            <strong>Credenciais de teste:</strong><br>
-            Usuário: <code>admin</code> &nbsp;·&nbsp; Senha: <code>123</code>
-        </div>
+        <a href="cadastrar.php" class="link-cadastro">Cadastrar</a>
 
     </div>
 
