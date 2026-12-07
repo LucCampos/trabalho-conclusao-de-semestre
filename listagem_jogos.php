@@ -178,7 +178,7 @@ if (!empty($params)) {
             <div class="filter-actions">
                 <button type="submit" class="btn-primary">🔍 Filtrar</button>
                 <?php if (!empty($_GET)): ?>
-                    <a href="listagem_musicas.php" class="btn-back">✖ Limpar</a>
+                    <a href="listagem_jogos.php" class="btn-back">✖ Limpar</a>
                 <?php endif; ?>
             </div>
         </form>
@@ -206,11 +206,11 @@ if (!empty($params)) {
             <?php endif; ?>
             <?php endwhile; ?>
 
-            <div style="color: white;">
+            <p style="color: white;">
             <?php else: ?>
                 <?php echo !empty($_GET) ? 'Nenhum jogo encontrado com esses filtros.' : 'Nenhum jogo cadastrado ainda.'; ?>
             <?php endif; ?>
-            </div>
+            </p>
     </div>
 
 
