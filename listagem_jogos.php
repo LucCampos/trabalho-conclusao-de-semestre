@@ -145,15 +145,15 @@ if (!empty($params)) {
         <form method="get" class="filter-form">
             <div class="filter-group">
                 <div class="filter-item">
-                    <label for="busca">Busca geral</label>
+                    <label for="busca" style="color: white;">Busca geral</label>
                     <input type="text" name="busca" id="busca"
                            value="<?php echo htmlspecialchars($_GET['busca'] ?? ''); ?>"
                            placeholder="Título, álbum ou artista…">
                 </div>
                 <div class="filter-item">
-                    <label for="artista">Artista</label>
+                    <label for="artista" style="color: white;">Empresa</label>
                     <select name="artista" id="artista">
-                        <option value="">Todos os artistas</option>
+                        <option value="">Todos as empresas</option>
                         <?php while ($a = $artistas->fetch_assoc()): ?>
                             <option value="<?php echo $a['id']; ?>"
                                 <?php echo (isset($_GET['artista']) && $_GET['artista'] == $a['id']) ? 'selected' : ''; ?>>
@@ -163,9 +163,9 @@ if (!empty($params)) {
                     </select>
                 </div>
                 <div class="filter-item">
-                    <label for="genero">Gênero</label>
+                    <label for="genero" style="color: white;">Gênero</label>
                     <select name="genero" id="genero">
-                        <option value="">Todos os gêneros</option>
+                        <option value="" style="color: white;">Todos os gêneros</option>
                         <?php while ($g = $generos->fetch_assoc()): ?>
                             <option value="<?php echo htmlspecialchars($g['genero']); ?>"
                                 <?php echo (isset($_GET['genero']) && $_GET['genero'] == $g['genero']) ? 'selected' : ''; ?>>
