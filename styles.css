@@ -271,12 +271,15 @@ textarea {
     margin-bottom: 2rem;
     position: fixed;
     background-color: transparent;
+    margin-left: 200px;
     border-bottom: 2px solid white;
-    border-bottom-right-radius: 20000px;
-    border-bottom-left-radius: 20000px;
+    gap: 6rem;
+    margin-top: 50px;
 }
-
-
+.topbar a {
+    padding-bottom: 50px;
+    font-size: 1.5rem;
+}
 
 .page-header {
     text-align: center;
@@ -300,8 +303,6 @@ textarea {
     gap: 1.25rem;
     max-width: 9000px;
     margin: 0 auto;
-    margin-left: 200px;
-    margin-bottom: 250px;
 }
 
 .menu-grid-novo {

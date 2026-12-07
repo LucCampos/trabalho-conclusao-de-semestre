@@ -21,16 +21,14 @@ include('valida_sessao.php');
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div class="container">
-    <!-- Botão de sair alinhado à direita -->
+      <!-- Botão de sair alinhado à direita -->
     <div class="topbar">
-        <div class="menu-grid-novo">
             <a><div>Sobre</div></a>
             <a><div>Jogos populares</div></a>
             <a><div>Nos contate</div></a>
             <a href="logout.php" style="color: white;"><div>Sair</div></a>  
-        </div>
     </div>
+<div class="container">
 
 
     <!-- Cabeçalho de boas-vindas -->
