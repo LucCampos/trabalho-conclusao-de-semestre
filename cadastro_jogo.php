@@ -241,7 +241,7 @@ if ($artista_id_filtro) {
 
             <div class="form-group">
                 <label for="imagem_capa" style="color: white;">Capa do jogo</label>
-                <input style="color: black;" type="file" id="imagem_capa" name="imagem_capa" accept="image/*">
+                <input style="color: white;" type="file" id="imagem_capa" name="imagem_capa" accept="image/*">
                 <small>JPG ou PNG · Máximo 5 MB<?php echo $musica ? ' · Deixe vazio para manter a capa atual' : ''; ?></small>
                 <?php if (!empty($musica['imagem_capa'])): ?>
                     <div class="current-image">
@@ -254,7 +254,7 @@ if ($artista_id_filtro) {
             <!-- Linha 4: Letra (ocupa as 2 colunas) -->
             <div class="form-group full">
                 <label for="letra" style="color: white;">Sobre o jogo</label>
-                <textarea style="color: black;" id="letra" name="letra"
+                <textarea style="color: white;" id="letra" name="letra"
                           placeholder="Cole a descrição do jogo aqui (opcional)…"><?php
                     echo htmlspecialchars($musica['letra'] ?? '');
                 ?></textarea>

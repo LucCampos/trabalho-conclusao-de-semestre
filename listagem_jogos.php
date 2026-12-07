@@ -206,9 +206,11 @@ if (!empty($params)) {
             <?php endif; ?>
             <?php endwhile; ?>
 
+            <div style="color: white;">
             <?php else: ?>
                 <?php echo !empty($_GET) ? 'Nenhum jogo encontrado com esses filtros.' : 'Nenhum jogo cadastrado ainda.'; ?>
             <?php endif; ?>
+            </div>
     </div>
 
 
