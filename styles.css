@@ -278,6 +278,7 @@ textarea {
 }
 
 .page-header h1 {
+    margin-top: 250px;
     font-family: "Lucida Console", "Courier New", monospace;
     font-size: 4rem;
     color: white;
@@ -307,7 +308,7 @@ textarea {
 }
 
 .menu-card {
-    background-color: rgba(0, 0, 0, 0.5);
+    background-color: rgba(255, 255, 255, 0.3);
     border-radius: var(--radius);
     box-shadow: var(--shadow-md);
     transition: transform .2s, box-shadow .2s;
