@@ -197,7 +197,7 @@ if (!empty($params)) {
         <?php while ($row = $musicas->fetch_assoc()):?>
     
         <?php if ($row['imagem_capa']): ?>
-            <a href="jogo.php">
+            <a href="jogo.php?id=<?php echo $row['id']; ?>">
             <img class="jogo-card" src="<?php echo htmlspecialchars($row['imagem_capa']); ?>"
                 alt="Capa" class="table-thumbnail" loading="lazy">
             </a>

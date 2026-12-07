@@ -168,17 +168,17 @@ $artistas = $conn->query("SELECT * FROM artistas ORDER BY nome");
         <div class="form-grid">
 
             <div class="form-group">
-                <label for="nome" style="color: white;">Nome do Artista <span style="color:var(--red)">*</span></label>
+                <label for="nome" style="color: white;">Nome da empresa <span style="color:var(--red)">*</span></label>
                 <input style="color: black;" type="text" id="nome" name="nome"
                        value="<?php echo htmlspecialchars($artista['nome'] ?? ''); ?>"
-                       required placeholder="Ex: Djavan, Marisa Monte…">
+                       required placeholder="Ex: Team Cherry, New Blood e etc...">
             </div>
 
             <div class="form-group">
                 <label for="genero" style="color: white;">Gênero</label>
                 <input style="color: black;" type="text" id="genero" name="genero"
                        value="<?php echo htmlspecialchars($artista['genero'] ?? ''); ?>"
-                       placeholder="Ex: MPB, Rock, Samba…">
+                       placeholder="Ex: Metroidvania, Roguelike e etc...">
             </div>
 
             <div class="form-group">
@@ -217,12 +217,12 @@ $artistas = $conn->query("SELECT * FROM artistas ORDER BY nome");
     <!-- -----------------------------------------------
          TABELA DE ARTISTAS CADASTRADOS
     ----------------------------------------------- -->
-    <h3>📋 Artistas Cadastrados</h3>
+    <h3>📋 Empresas Cadastradas</h3>
 
     <div class="table-container">
         <table>
             <thead style="background-color: rgba(0, 0, 0, 0.5);">
-                <tr>
+                <tr style="background-color: white;">
                     <th style="color: black;" class="col-foto">Foto</th>
                     <th style="color: black;">Nome</th>
                     <th style="color: black;">Gênero</th>
@@ -252,14 +252,14 @@ $artistas = $conn->query("SELECT * FROM artistas ORDER BY nome");
                                     <a  href="?delete_id=<?php echo $row['id']; ?>"
                                        onclick="return confirm('Excluir <?php echo addslashes($row['nome']); ?>?')"
                                        class="btn-delete">🗑️</a>
-                                    <a href="cadastro_musica.php?artista_id=<?php echo $row['id']; ?>"
+                                    <a href="cadastro_jogo.php?artista_id=<?php echo $row['id']; ?>"
                                        class="btn-music">Jogos</a>
                                 </div>
                             </td>
                         </tr>
                     <?php endwhile; ?>
                 <?php else: ?>
-                    <tr ><td colspan="5" class="empty-cell" >Nenhum artista cadastrado ainda.</td></tr>
+                    <tr ><td colspan="5" class="empty-cell" >Nenhuma empresa cadastrada ainda.</td></tr>
                 <?php endif; ?>
             </tbody>
         </table>

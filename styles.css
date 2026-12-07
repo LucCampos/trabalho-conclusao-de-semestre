@@ -15,9 +15,11 @@
     --primary:     #2c3e50;
     --blue:        #3498db;
     --blue-dark:   #2980b9;
-    --green:       #27ae60;
-    --red:         #e74c3c;
+    --green:       #2d7ee1;
+    --red:         #b33f7d;
     --red-dark:    #c0392b;
+    --new-red: #a14ee6;
+    --new-red-dark: #8a3cac;
     --bg:          #f0f2f5;
     --surface:     #ffffff;
     --border:      #dde1e7;
@@ -95,8 +97,8 @@ input:focus,
 textarea:focus,
 select:focus {
     outline: none;
-    border-color: var(--blue);
-    box-shadow: 0 0 0 3px rgba(52,152,219,.15);
+    border-color: var(--new-red);
+    box-shadow: 0 0 0 3px rgba(155, 39, 39, 0.15);
 }
 
 
@@ -132,21 +134,21 @@ select:focus {
 .btn-primary {
     padding: .65rem 1.4rem;
     font-size: .95rem;
-    background: var(--blue);
+    background: var(--new-red);
     color: #fff;
 }
-.btn-primary:hover { background: var(--blue-dark); transform: translateY(-1px); box-shadow: var(--shadow-sm); }
+.btn-primary:hover { background: var(--new-red-dark); transform: translateY(-1px); box-shadow: var(--shadow-sm); }
 
 .btn-back        { background-color: rgba(0, 0, 0, 0.5); color: #fff; }
 .btn-back:hover  { background: #1a252f; transform: translateX(-10px);}
 
 /* E acrescente as cores específicas de cada botão novo: */
-.btn-edit           { background: var(--blue);  color: #fff; }
-.btn-edit:hover      { background: var(--blue-dark); }
+.btn-edit           { background: var(--new-red);  color: #fff; }
+.btn-edit:hover      { background: var(--new-red-dark); }
 .btn-delete         { background: var(--red);   color: #fff; }
 .btn-delete:hover    { background: var(--red-dark); }
 .btn-music          { background: var(--green); color: #fff; }
-.btn-music:hover     { background: #219a52; }
+.btn-music:hover     { background: #3a25a4; }
 .btn-youtube        { background: #ff0000; color: #fff; }
 .btn-youtube:hover  { background: #cc0000; }
 
@@ -617,39 +619,51 @@ td.empty-cell {
     margin: 0 auto;
 }
 
+.titulo-jogo {
+    color: white;
+    font-size: 3rem;
+}
+
 .preco {
     color: white;
 }
 
-
-
-.teste {
-    margin-top: 15px;
-    background-color: rgba(255, 255, 255, 0.1);
-}
-
 .buy-button {
     text-align: right;
-    margin-left: 176px;
+    margin-left: 166px;
     padding-left: 25px;
     padding-right: 25px;
     padding-bottom: 6px;
     padding-top: 6px;
+    border: none;
+    text-decoration: none;
+    background-color: var(--new-red);
+    color: white;
+}
+
+.buy-button:hover {
+    background-color: var(--new-red-dark);
 }
 
 .teste {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    margin-top: 15px;
+    padding-top: 10px;
+    padding-bottom: 10px;
 }
 
 .jogo-descricao {
     color: white;
     text-align: left;
+    margin-left: 15px;
+    margin-top: 25px;
 }
 
 .preco {
     color: white;
-    padding-top: 6px;
+    margin-left: 10px;
+    font-size: 1.15rem;
 }
 
 /* -----------------------------------------------
