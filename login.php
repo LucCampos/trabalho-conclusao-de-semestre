@@ -89,8 +89,10 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
     <div class="login-card">
 
         <div class="login-header">
-            <div><h1>🎮 Catálogo de jogos</h1>
-            <p>Entre com suas credenciais</p></div>
+            <div>
+            <h1>Level up!</h1>    
+            
+            <p>Bem vindo ao Level Up!<br>entre com suas credenciais</p></div>
             
         </div>
 
@@ -143,6 +145,16 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
         <a class="link-cadastro" href="cadastrar.php">Cadastrar</a>
 
     </div>
+
+         <div class="login-title">
+            <div class="logo-header">
+                   <img src="img/Design sem nome (3).png" alt="Logo" class="img">
+
+            </div>
+
+        </div>
+
+
 
 </body>
 

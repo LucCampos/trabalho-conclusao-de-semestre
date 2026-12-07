@@ -187,21 +187,47 @@ textarea {
 ----------------------------------------------- */
 .login-page {
     display: flex;
-    justify-content: center;
-    align-items: center;
+    justify-content: left;
+    align-items: left;
     min-height: 100vh;
+    margin-left: 200px;
      background-image: url("img/papel-de-parede-de-perspectiva-de-linha-de-sintetizador-retro-da-moda-com-efeito-de-fumaca_1017-43048.jpg");
 
     padding: 1rem;
 }
+
+.logo-header {
+    display: flex;
+    align-items: center; 
+    gap: 10px; 
+}
+
+.img {
+    width: 800px;
+    height: auto;
     
+}
+.login-title {
+
+    
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-md);
+    width: 237px;
+    margin-bottom: 395px;
+    margin-left: 100px;
+    margin-top: 100px;
+
+}
+
 .login-card {
     background-color: #dacbff;
     padding: 2.5rem 2rem;
     border-radius: var(--radius);
     box-shadow: var(--shadow-md);
-    width: 100%;
+    width: 400px;
     max-width: 400px;
+    margin-bottom: 95px;
+    margin-top: 100px;
 }
 
 .login-card form {
