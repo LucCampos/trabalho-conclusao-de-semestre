@@ -42,7 +42,7 @@ body {
     background-color: var(--bg);
     line-height: 1.6;
     min-height: 100vh;
-    background-image: url("img/fundo copy.jpg");
+    background-image: url("img/360_F_2017994699_cPQnShSmBgWibMjja4F7lTPkhmyzkcAm.jpg");
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
@@ -231,6 +231,7 @@ textarea {
 .login-card .btn-primary {
     width: 100%;
     margin-top: .25rem;
+    align-items: right;
 }
 
 .login-hint {
