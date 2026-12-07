@@ -32,21 +32,21 @@
         <p class="preco">Preço: R$10,00</p>
     </div>
     <div>
-        <button class="buy-button">Comprar</button>
+        <button class="btn-primary">Comprar</button>
     </div>
 
     </section>
 
     </div>
+ <div class="jogo-descricao"> <br><br><br>
 
-    <div class="jogo-descricao"><br><br><br>
-        <p>Descrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatória</p>
+    <p>descrição</p>
+        
     </div>
 
     </section>
 </section>
 
-</div>
 
 </body>
 </html>

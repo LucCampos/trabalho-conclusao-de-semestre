@@ -621,9 +621,7 @@ td.empty-cell {
     color: white;
 }
 
-.preco:hover {
 
-}
 
 .teste {
     margin-top: 15px;
@@ -646,9 +644,7 @@ td.empty-cell {
 
 .jogo-descricao {
     color: white;
-    text-align: justify;
-    margin-left: 30px;
-    margin-right: 30px;
+    text-align: left;
 }
 
 .preco {
