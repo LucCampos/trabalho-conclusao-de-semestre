@@ -46,6 +46,16 @@ include('valida_sessao.php');
 
     </div>
 
+    <div class="exemplo-1">
+        <div>
+            <img href="img/ultrakill.jpg">
+        </div>
+
+        <div>
+            
+        </div>
+    </div>
+
     <!-- Grade de cards do menu -->
     <div class="menu-grid">
 
@@ -76,5 +86,9 @@ include('valida_sessao.php');
     </div>
 
 </div>
+
+<footer>
+    $copy teste teste teste 2026
+</footer>
 </body>
 </html>
