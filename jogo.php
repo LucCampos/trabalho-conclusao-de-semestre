@@ -28,8 +28,8 @@
     </iframe>
     
     <section class="teste">
-    <div>
-        <p>Preço: R$10,00</p>
+    <div class="botao-preco">
+        <p class="preco">Preço: R$10,00</p>
     </div>
     <div>
         <button class="buy-button">Comprar</button>
@@ -42,6 +42,8 @@
     <div class="jogo-descricao"><br><br><br>
         <p>Descrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatóriaDescrição super aleatória</p>
     </div>
+
+    </section>
 </section>
 
 </div>
