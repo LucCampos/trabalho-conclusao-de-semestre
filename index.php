@@ -22,7 +22,6 @@ include('valida_sessao.php');
 </head>
 <body>
 <div class="container">
-
     <!-- Botão de sair alinhado à direita -->
     <div class="topbar">
         <div class="menu-grid-novo">
@@ -31,9 +30,8 @@ include('valida_sessao.php');
             <a><div>Nos contate</div></a>
             <a href="logout.php" style="color: white;"><div>Sair</div></a>  
         </div>
-
-        <hr>
     </div>
+
 
     <!-- Cabeçalho de boas-vindas -->
     <div class="page-header">
@@ -47,14 +45,14 @@ include('valida_sessao.php');
     </div>
 
     <div class="exemplo-1">
-        <div>
-            <img href="img/ultrakill.jpg">
-        </div>
+            <img src="img/ultrakill.jpg" width="1550">
+            <p style="color: white;">Nosso site traz para você as experiências mais incriveis diretamente a você! Garantindo que também possa passar seus jogos favoritos para que outras pessoas conheçam.</p>
+    </div><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 
-        <div>
-            
-        </div>
-    </div>
+        <div class="exemplo-2">
+            <p style="color: white;">Nosso site traz para você as experiências mais incriveis diretamente a você! Garantindo que também possa passar seus jogos favoritos para que outras pessoas conheçam.</p>
+            <img src="img/ultrakill.jpg" width="1550">
+    </div><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 
     <!-- Grade de cards do menu -->
     <div class="menu-grid">

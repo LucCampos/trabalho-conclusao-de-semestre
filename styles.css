@@ -262,7 +262,6 @@ textarea {
     padding: 24px 32px;
 }
 
-
 /* -----------------------------------------------
    7. MENU PRINCIPAL (específico desta tela)
 ----------------------------------------------- */
@@ -270,7 +269,14 @@ textarea {
     display: flex;
     justify-content: flex-end;
     margin-bottom: 2rem;
+    position: fixed;
+    background-color: transparent;
+    border-bottom: 2px solid white;
+    border-bottom-right-radius: 20000px;
+    border-bottom-left-radius: 20000px;
 }
+
+
 
 .page-header {
     text-align: center;
@@ -290,10 +296,11 @@ textarea {
 
 .menu-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(240px, 2fr));
     gap: 1.25rem;
     max-width: 9000px;
     margin: 0 auto;
+    margin-left: 200px;
     margin-bottom: 250px;
 }
 
@@ -331,6 +338,34 @@ textarea {
     text-align: center;
     text-decoration: none;
     color: var(--text);
+}
+
+.exemplo-1 {
+    display: flex;
+    margin-left: 40px;
+    margin-right: 40px;
+}
+
+.exemplo-1 p {
+    padding-top: 40px;
+    padding-left: 20px;
+    font-size: 1.6rem;
+    text-align: justify;
+    line-height: 40px;
+}
+
+.exemplo-2 {
+    display: flex;
+    margin-left: 40px;
+    margin-right: 40px;
+}
+
+.exemplo-2 p {
+    padding-top: 40px;
+    padding-right: 20px;
+    font-size: 1.6rem;
+    text-align: justify;
+    line-height: 40px;
 }
 
 .jogo-card {
