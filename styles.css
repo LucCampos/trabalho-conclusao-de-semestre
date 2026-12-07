@@ -274,7 +274,9 @@ textarea {
 
 .page-header {
     text-align: center;
-    margin-bottom: 2.5rem;
+    margin-top: 220px;
+    margin-bottom: 350px;
+    
 }
 
 .page-header h1 {
@@ -282,7 +284,6 @@ textarea {
     font-family: "Lucida Console", "Courier New", monospace;
     font-size: 4rem;
     color: white;
-    margin-bottom: .35rem;
 }
 
 .page-header p { color: white; font-size: 1rem;}
@@ -293,6 +294,7 @@ textarea {
     gap: 1.25rem;
     max-width: 9000px;
     margin: 0 auto;
+    margin-bottom: 250px;
 }
 
 .menu-grid-novo {
