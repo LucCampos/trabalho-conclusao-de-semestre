@@ -140,7 +140,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
             <button type="submit" class="btn-primary">Entrar</button>
         </form>
 
-        <a href="cadastrar.php" class="link-cadastro">Cadastrar</a>
+        <a class="link-cadastro" href="cadastrar.php">Cadastrar</a>
 
     </div>
 
