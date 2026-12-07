@@ -191,7 +191,7 @@ textarea {
     align-items: left;
     min-height: 100vh;
     margin-left: 200px;
-     background-image: url("img/papel-de-parede-de-perspectiva-de-linha-de-sintetizador-retro-da-moda-com-efeito-de-fumaca_1017-43048.jpg");
+     background-image: url("img/imagesfundo.jpg");
 
     padding: 1rem;
 }
@@ -203,7 +203,7 @@ textarea {
 }
 
 .img {
-    width: 800px;
+    width: 1500px;
     height: auto;
     
 }
@@ -213,7 +213,7 @@ textarea {
     border-radius: var(--radius);
     box-shadow: var(--shadow-md);
     width: 237px;
-    margin-bottom: 395px;
+    margin-bottom: 100px;
     margin-left: 100px;
     margin-top: 100px;
 
