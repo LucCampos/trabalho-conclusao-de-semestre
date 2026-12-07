@@ -42,7 +42,7 @@ body {
     background-color: var(--bg);
     line-height: 1.6;
     min-height: 100vh;
-    background-image: url("img/360_F_2017994699_cPQnShSmBgWibMjja4F7lTPkhmyzkcAm.jpg");
+    background-image: url("img/fundo-de-fumo_23-2151916839.png");
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
@@ -196,7 +196,7 @@ textarea {
 }
     
 .login-card {
-    background-color: #dacbff;
+    background: var(--surface);
     padding: 2.5rem 2rem;
     border-radius: var(--radius);
     box-shadow: var(--shadow-md);
@@ -205,7 +205,7 @@ textarea {
 }
 
 .login-card form {
-    background-color: #dacbff;
+    background: none;
     box-shadow: none;
     padding: 0;
     margin: 0;
@@ -231,7 +231,6 @@ textarea {
 .login-card .btn-primary {
     width: 100%;
     margin-top: .25rem;
-    align-items: right;
 }
 
 .login-hint {
@@ -262,6 +261,7 @@ textarea {
     padding: 24px 32px;
 }
 
+
 /* -----------------------------------------------
    7. MENU PRINCIPAL (específico desta tela)
 ----------------------------------------------- */
@@ -269,56 +269,32 @@ textarea {
     display: flex;
     justify-content: flex-end;
     margin-bottom: 2rem;
-    position: fixed;
-    background-color: transparent;
-    margin-left: 200px;
-    border-bottom: 2px solid white;
-    gap: 6rem;
-    margin-top: 50px;
-}
-.topbar a {
-    padding-bottom: 50px;
-    font-size: 1.5rem;
 }
 
 .page-header {
     text-align: center;
-    margin-top: 220px;
-    margin-bottom: 350px;
-    
+    margin-bottom: 2.5rem;
 }
 
 .page-header h1 {
-    margin-top: 250px;
     font-family: "Lucida Console", "Courier New", monospace;
     font-size: 4rem;
     color: white;
+    margin-bottom: .35rem;
 }
 
 .page-header p { color: white; font-size: 1rem;}
 
 .menu-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 2fr));
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
     gap: 1.25rem;
     max-width: 9000px;
     margin: 0 auto;
 }
 
-.menu-grid-novo {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 2fr));
-    gap: 2rem;
-    max-width: 9000px;
-    margin: 0 auto;
-    margin-top: 20px;
-    margin-bottom: 20px;
-    color: white;
-    font-size: 1.25rem;
-}
-
 .menu-card {
-    background-color: rgba(255, 255, 255, 0.3);
+    background-color: rgba(0, 0, 0, 0.5);
     border-radius: var(--radius);
     box-shadow: var(--shadow-md);
     transition: transform .2s, box-shadow .2s;

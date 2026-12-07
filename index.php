@@ -21,15 +21,12 @@ include('valida_sessao.php');
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-      <!-- Botão de sair alinhado à direita -->
-    <div class="topbar">
-            <a><div>Sobre</div></a>
-            <a><div>Jogos populares</div></a>
-            <a><div>Nos contate</div></a>
-            <a href="logout.php" style="color: white;"><div>Sair</div></a>  
-    </div>
 <div class="container">
 
+    <!-- Botão de sair alinhado à direita -->
+    <div class="topbar">
+        <a href="logout.php" class="btn-back">🚪 Sair</a>
+    </div>
 
     <!-- Cabeçalho de boas-vindas -->
     <div class="page-header">
@@ -38,19 +35,8 @@ include('valida_sessao.php');
             $_SESSION['usuario'] contém o nome salvo no login.
             htmlspecialchars() protege contra XSS na exibição.
         -->
-        <p>Olá, <strong><?php echo htmlspecialchars($_SESSION['usuario']); ?></strong>! Bem vindo a um reino de ideias, onde planeja começar?</p>
-
+        <p>Olá, <strong><?php echo htmlspecialchars($_SESSION['usuario']); ?></strong>! Bem vindo a um reino de ideias, onde planeja começar?</p><br><hr>
     </div>
-
-    <div class="exemplo-1">
-            <img src="img/ultrakill.jpg" width="1550">
-            <p style="color: white;">Nosso site traz para você as experiências mais incriveis diretamente a você! Garantindo que também possa passar seus jogos favoritos para que outras pessoas conheçam.</p>
-    </div><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
-
-        <div class="exemplo-2">
-            <p style="color: white;">Nosso site traz para você as experiências mais incriveis diretamente a você! Garantindo que também possa passar seus jogos favoritos para que outras pessoas conheçam.</p>
-            <img src="img/ultrakill.jpg" width="1550">
-    </div><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 
     <!-- Grade de cards do menu -->
     <div class="menu-grid">
@@ -82,9 +68,5 @@ include('valida_sessao.php');
     </div>
 
 </div>
-
-<footer>
-    $copy teste teste teste 2026
-</footer>
 </body>
 </html>
