@@ -190,7 +190,7 @@ $artistas = $conn->query("SELECT * FROM artistas ORDER BY nome");
 
             <div class="form-group">
                 <label for="imagem" style="color: white;">Foto do Artista</label>
-                <input style="color: black;" type="file" id="imagem" name="imagem" accept="image/*">
+                <input style="color: white;" type="file" id="imagem" name="imagem" accept="image/*">
                 <small>JPG ou PNG · Máximo 5 MB<?php echo $artista ? ' · Deixe vazio para manter a foto atual' : ''; ?></small>
 
                 <?php if (!empty($artista['imagem'])): ?>
@@ -259,7 +259,7 @@ $artistas = $conn->query("SELECT * FROM artistas ORDER BY nome");
                         </tr>
                     <?php endwhile; ?>
                 <?php else: ?>
-                    <tr ><td colspan="5" class="empty-cell" >Nenhuma empresa cadastrada ainda.</td></tr>
+                    <tr ><td colspan="5" class="empty-cell" style="color: white;">Nenhuma empresa cadastrada ainda.</td></tr>
                 <?php endif; ?>
             </tbody>
         </table>
