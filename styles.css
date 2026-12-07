@@ -638,6 +638,10 @@ td.empty-cell {
     text-align: left;
 }
 
+.preco {
+    color: white;
+    padding-left: 50px;
+}
 
 /* -----------------------------------------------
    15. UTILITÁRIOS

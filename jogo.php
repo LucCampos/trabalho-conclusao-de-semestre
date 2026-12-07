@@ -28,8 +28,8 @@
     </iframe>
     
     <section class="teste">
-    <div>
-        <p style="color: white;">Preço: R$10,00</p>
+    <div class="botao-preco">
+        <p class="preco">Preço: R$10,00</p>
     </div>
     <div>
         <button class="btn-primary">Comprar</button>
@@ -43,8 +43,8 @@
     <p>descrição</p>
         
     </div>
-</div>
-    
+
+    </section>
 </section>
 
 
