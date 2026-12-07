@@ -625,9 +625,18 @@ td.empty-cell {
 
 }
 
+.teste {
+    margin-top: 15px;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
 .buy-button {
     text-align: right;
-    margin-left: 230px;
+    margin-left: 176px;
+    padding-left: 25px;
+    padding-right: 25px;
+    padding-bottom: 6px;
+    padding-top: 6px;
 }
 
 .teste {
@@ -644,7 +653,7 @@ td.empty-cell {
 
 .preco {
     color: white;
-    padding-left: 50px;
+    padding-top: 6px;
 }
 
 /* -----------------------------------------------
