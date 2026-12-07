@@ -25,7 +25,14 @@ include('valida_sessao.php');
 
     <!-- Botão de sair alinhado à direita -->
     <div class="topbar">
-        <a href="logout.php" class="btn-back">🚪 Sair</a>
+        <div class="menu-grid-novo">
+            <a><div>Sobre</div></a>
+            <a><div>Jogos populares</div></a>
+            <a><div>Nos contate</div></a>
+            <a href="logout.php" style="color: white;"><div>Sair</div></a>  
+        </div>
+
+        <hr>
     </div>
 
     <!-- Cabeçalho de boas-vindas -->
@@ -35,7 +42,8 @@ include('valida_sessao.php');
             $_SESSION['usuario'] contém o nome salvo no login.
             htmlspecialchars() protege contra XSS na exibição.
         -->
-        <p>Olá, <strong><?php echo htmlspecialchars($_SESSION['usuario']); ?></strong>! Bem vindo a um reino de ideias, onde planeja começar?</p><br><hr>
+        <p>Olá, <strong><?php echo htmlspecialchars($_SESSION['usuario']); ?></strong>! Bem vindo a um reino de ideias, onde planeja começar?</p>
+
     </div>
 
     <!-- Grade de cards do menu -->
