@@ -708,9 +708,9 @@ small {
     box-shadow: var(--shadow-md);
     overflow: hidden;
     margin-bottom: 1.5rem;
-    margin-left: -10px;
-    padding-left: -90px;
-    padding-right: 310px;
+    margin-left: -5px;
+    padding-left: -50px;
+    padding-right: 350px;
 }
 
 table {
@@ -723,7 +723,7 @@ th, td {
     text-align: left;
     vertical-align: middle;
     border-bottom: 1px solid var(--border);
-    padding-right: 94px;
+    padding-right: 70px;
 }
 
 th {
