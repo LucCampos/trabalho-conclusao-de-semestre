@@ -177,10 +177,10 @@ $artistas = $conn->query("SELECT * FROM artistas ORDER BY nome");
             </div><br>
 
             <div class="form-group">
-                <label for="genero" style="color: white;">Gênero</label>
+                <label for="genero" style="color: white;">Tem prêmio?</label>
                 <input style="color: black;" type="text" id="genero" name="genero"
                        value="<?php echo htmlspecialchars($artista['genero'] ?? ''); ?>"
-                       placeholder="Ex: Metroidvania, Roguelike e etc...">
+                       placeholder="Sim/ Não">
             </div><br>
 
             <div class="form-group">
@@ -228,7 +228,7 @@ $artistas = $conn->query("SELECT * FROM artistas ORDER BY nome");
                 <tr style="background-color: white;">
                     <th style="color: black;" class="col-foto">Foto</th>
                     <th style="color: black;">Nome</th>
-                    <th style="color: black;">Gênero</th>
+                    <th style="color: black;">Tem prêmio</th>
                     <th style="color: black;">País</th>
                     <th style="color: black;" class="col-acoes">Ações</th>
                 </tr>
@@ -247,7 +247,14 @@ $artistas = $conn->query("SELECT * FROM artistas ORDER BY nome");
                                 <?php endif; ?>
                             </td>
                             <td style="color: white;"><?php echo htmlspecialchars($row['nome']); ?></td>
-                            <td style="color: white;"><?php echo htmlspecialchars($row['genero']) ?: '—'; ?></td>
+                            <td style="color: white;">
+                                <?php if (($row['genero'] === "sim") or ($row['genero'] === "Sim")):?>
+                                    <img src="img/trofeu.png" width="50px">
+                                <?php else:?>
+                                    <img src="img/X.png" width="50px">
+                                <?php endif;?>
+
+                            </td>
                             <td style="color: white;"><?php echo htmlspecialchars($row['pais'])   ?: '—'; ?></td>
                             <td>
                                 <div class="action-buttons">

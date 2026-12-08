@@ -709,7 +709,7 @@ small {
     overflow: hidden;
     margin-bottom: 1.5rem;
     margin-left: -10px;
-    padding-left: -60px;
+    padding-left: -90px;
     padding-right: 310px;
 }
 
@@ -723,7 +723,7 @@ th, td {
     text-align: left;
     vertical-align: middle;
     border-bottom: 1px solid var(--border);
-    padding-right: 102px;
+    padding-right: 94px;
 }
 
 th {
