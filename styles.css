@@ -699,6 +699,33 @@ small {
     gap: 16px;
 }
 
+@keyframes movertabela {
+    0% {
+        opacity: 0;
+        transform: translateX(500px);
+    }
+
+    100% {
+        transform: translateX(0px);
+    }
+}
+
+@keyframes opacidade {
+    0% {
+        opacity: 0;
+        transform: translateX(-500px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateX(0px);
+    }
+}
+
+.mover {
+        animation: opacidade 2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
 /* -----------------------------------------------
    11. TABELAS
 ----------------------------------------------- */
@@ -711,6 +738,7 @@ small {
     margin-left: -5px;
     padding-left: -50px;
     padding-right: 350px;
+    animation: movertabela 2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
 table {
@@ -832,6 +860,7 @@ td.empty-cell {
     gap: 1.25rem;
     max-width: 9000px;
     margin: 0 auto;
+    animation: novomove 2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
 .titulo-jogo {

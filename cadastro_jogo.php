@@ -148,7 +148,6 @@ if ($artista_id_filtro) {
 </head>
 <body>
 <div class="container">
-
     <div class="page-header-bar">
         <h2><?php echo $jogo ? '✏️ Editar Jogo' : '➕ Novo Jogo'; ?></h2>
         <div class="header-actions">
@@ -160,6 +159,7 @@ if ($artista_id_filtro) {
         </div>
     </div>
 
+        <div class="mover">
     <?php if (isset($mensagem)): ?>
         <div class="message <?php echo $class; ?>">
             <?php echo $class === 'success' ? '✅' : '⚠️'; ?> <?php echo $mensagem; ?>
@@ -298,6 +298,8 @@ if ($artista_id_filtro) {
             </table>
         </div>
     <?php endif; ?>
+
+    </div>
 
 </div>
 </body>
