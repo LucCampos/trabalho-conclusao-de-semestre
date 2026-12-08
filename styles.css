@@ -205,12 +205,13 @@ textarea {
 .img {
     width: 1500px;
     height: auto;
-    margin-right: -700px;
-    margin-bottom: -700px;
+    margin-right: -490px;
+    margin-bottom: -500px;
 
     animation: move 2s ease-in both;
     animation-iteration-count: infinite;
 }
+
 
 @keyframes move {
   0% {
@@ -227,7 +228,6 @@ textarea {
 }
 
 .login-title {
-
     border-radius: var(--radius);
     box-shadow: var(--shadow-md);
     width: 237px;
@@ -254,6 +254,99 @@ textarea {
     padding: 0;
     margin: 0;
 }
+
+@keyframes cadastromover {
+    0% {
+        transform: translateX(0px);
+    }
+    100% {
+        transform: translateX(340px);
+    }
+}
+
+@keyframes imagemopa {
+    0% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 0;
+    }
+}
+
+.img-cadastro {
+    width: 1500px;
+    height: auto;
+    margin-right: -490px;
+    margin-bottom: -500px;
+
+    animation: imagemopa 0.5s ease-in both;
+}
+
+.img-voltar {
+    width: 1500px;
+    height: auto;
+    margin-right: -490px;
+    margin-bottom: -500px;
+
+    animation: imagemvoltar 0.5s ease-in both;
+}
+
+.login-card-novo {
+    background: var(--surface);
+    padding: 2.5rem 2rem;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-md);
+    width: 400px;
+    max-width: 400px;
+    margin-bottom: 95px;
+    margin-top: 100px;
+    animation: cadastromover 2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.login-card-novo form {
+    background: none;
+    box-shadow: none;
+    padding: 0;
+    margin: 0;
+}
+
+@keyframes loginmover {
+    0% {
+        transform: translateX(340px);
+    }
+    100% {
+        transform: translateX(0px);
+    }
+}
+
+@keyframes imagemvoltar {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+.login-card-voltar {
+    background: var(--surface);
+    padding: 2.5rem 2rem;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-md);
+    width: 400px;
+    max-width: 400px;
+    margin-bottom: 95px;
+    margin-top: 100px;
+    animation: loginmover 2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.login-card-voltar form {
+    background: none;
+    box-shadow: none;
+    padding: 0;
+    margin: 0;
+}
+
 
 .login-header {
     text-align: center;
@@ -630,7 +723,7 @@ th, td {
     text-align: left;
     vertical-align: middle;
     border-bottom: 1px solid var(--border);
-    padding-right: 70px;
+    padding-right: 102px;
 }
 
 th {

@@ -14,7 +14,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
     // Mensagem (Feedback para o usuário)
     if($conn->query($sql) === TRUE) {
-        header("Location: login.php");
+        header("Location: login-dois.php");
     } else {
         echo "Erro ao cadastrar: " . $conn->error;
     }
@@ -39,7 +39,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
 <body class="login-page">
 
-    <div class="login-card">
+    <div class="login-card-novo">
 
         <div class="login-header">
             <div>
@@ -81,7 +81,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             <button type="submit" class="btn-primary">Cadastrar</button>
         </form>
 
-        <a class="link-cadastro" href="login.php">Voltar ao login</a>
+        <a class="link-cadastro" href="login-dois.php">Voltar ao login</a>
 
     </div>
 
@@ -89,7 +89,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
          <div class="login-title">
             <div class="logo-header">
-                   <img src="img/Design sem nome (3).png" alt="Logo" class="img">
+                   <img src="img/Design sem nome (3).png" alt="Logo" class="img-cadastro">
 
             </div>
 
