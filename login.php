@@ -126,7 +126,8 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
                     value="<?php echo htmlspecialchars($_POST['usuario'] ?? ''); ?>"
                     required
                     autocomplete="username"
-                    placeholder="Seu usuário">
+                    placeholder="Seu usuário"
+                    style="color: black;">
             </div>
 
             <div class="form-group">
@@ -136,7 +137,8 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
                     name="senha"
                     required
                     autocomplete="current-password"
-                    placeholder="Sua senha">
+                    placeholder="Sua senha"
+                    style="color: black;">
             </div>
 
             <button type="submit" class="btn-primary">Entrar</button>

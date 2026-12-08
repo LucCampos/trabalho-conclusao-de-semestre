@@ -7,7 +7,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $senha = $_POST['senha'];
     $nome = $_POST['usuario'];
 
-    $senhacriptografada = password_hash('$senha', PASSWORD_BCRYPT);
+    $senhacriptografada = password_hash($senha, PASSWORD_BCRYPT);
 
     // MySql de atualização
     $sql = "INSERT INTO usuarios (usuario, senha) VALUES ('$nome', '$senhacriptografada')";
