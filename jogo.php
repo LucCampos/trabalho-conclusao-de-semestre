@@ -121,9 +121,7 @@ $videoId = getYoutubeVideoId($jogo['youtube_link'] ?? '');
                     <!-- Usa a coluna 'album' onde você está salvando o preço -->
                     <p class="preco">Preço: <?php echo htmlspecialchars($jogo['album'] ?: 'Grátis'); ?></p>
                 </div>
-                <div>
-                    <button class="buy-button">Comprar</button>
-                </div>
+                
             </section>
         </div>
         
