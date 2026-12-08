@@ -46,7 +46,7 @@ $id = intval($_GET['id']);
 
 $stmt = $conn->prepare("
     SELECT m.*, a.nome AS artista_nome
-    FROM musicas m
+    FROM jogos m
     JOIN artistas a ON m.artista_id = a.id
     WHERE m.id = ?
 ");
@@ -74,7 +74,6 @@ function getYoutubeVideoId(?string $url) {
     return "";
 }
 
-// Usa a coluna 'youtube_link' conforme cadastro_musica.php
 $videoId = getYoutubeVideoId($jogo['youtube_link'] ?? '');
 ?>
 

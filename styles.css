@@ -191,7 +191,7 @@ textarea {
     align-items: left;
     min-height: 100vh;
     margin-left: 200px;
-     background-image: url("img/imagesfundo.jpg");
+    background-image: url("img/imagesfundo.jpg");
 
     padding: 1rem;
 }
@@ -205,8 +205,27 @@ textarea {
 .img {
     width: 1500px;
     height: auto;
-    
+    margin-right: -700px;
+    margin-bottom: -700px;
+
+    animation: move 2s ease-in both;
+    animation-iteration-count: infinite;
 }
+
+@keyframes move {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(40px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
 .login-title {
 
     border-radius: var(--radius);
@@ -290,6 +309,27 @@ textarea {
 /* -----------------------------------------------
    7. MENU PRINCIPAL (específico desta tela)
 ----------------------------------------------- */
+@keyframes novomove {
+  0%{
+    opacity: 0;
+    transform: translateY(500px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0px);
+  }
+}
+
+@keyframes borda {
+  0%{
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
 .topbar {
     display: flex;
     justify-content: flex-end;
@@ -299,6 +339,7 @@ textarea {
 .page-header {
     text-align: center;
     margin-bottom: 2.5rem;
+
 }
 
 .page-header h1 {
@@ -306,9 +347,10 @@ textarea {
     font-size: 4rem;
     color: white;
     margin-bottom: .35rem;
+    animation: novomove 2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
-.page-header p { color: white; font-size: 1rem;}
+.page-header p { color: white; font-size: 1rem; opacity: 0; animation: novomove 2s cubic-bezier(0.16, 1, 0.3, 1) forwards; animation-delay: 0.3s;}
 
 .menu-grid {
     display: grid;
@@ -319,6 +361,7 @@ textarea {
 }
 
 .menu-card {
+    opacity: 0;
     background-color: rgba(0, 0, 0, 0.5);
     border-radius: var(--radius);
     box-shadow: var(--shadow-md);
@@ -326,6 +369,14 @@ textarea {
     padding-top: 60px;
     padding-bottom: 60px;
     border: 0px solid var(--border);
+    animation: novomove 2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    animation-delay: 0.6s;
+}
+
+.borda-ani {
+    opacity: 0;
+    animation: borda 6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    animation-delay: 1.2s;
 }
 
 .menu-card:hover {
@@ -506,6 +557,15 @@ small {
     grid-column: 1 / -1;
 }
 
+/* Grid de 2 colunas para formulários */
+.form-grid-novo {
+    margin-right: -10px;
+}
+
+.form-grid-novo input {
+    margin-right: 160px;
+}
+
 
 /* Grupo de botões abaixo do form */
 .form-actions {
@@ -555,6 +615,9 @@ small {
     box-shadow: var(--shadow-md);
     overflow: hidden;
     margin-bottom: 1.5rem;
+    margin-left: -10px;
+    padding-left: -60px;
+    padding-right: 310px;
 }
 
 table {
@@ -567,6 +630,7 @@ th, td {
     text-align: left;
     vertical-align: middle;
     border-bottom: 1px solid var(--border);
+    padding-right: 70px;
 }
 
 th {

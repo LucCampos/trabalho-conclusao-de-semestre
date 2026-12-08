@@ -167,28 +167,28 @@ $artistas = $conn->query("SELECT * FROM artistas ORDER BY nome");
 
         <input type="hidden" name="id" value="<?php echo $artista['id'] ?? ''; ?>">
 
-        <div class="form-grid">
+        <div class="form-grid-novo">
 
             <div class="form-group">
                 <label for="nome" style="color: white;">Nome da empresa <span style="color:var(--red)">*</span></label>
                 <input style="color: black;" type="text" id="nome" name="nome"
                        value="<?php echo htmlspecialchars($artista['nome'] ?? ''); ?>"
                        required placeholder="Ex: Team Cherry, New Blood e etc...">
-            </div>
+            </div><br>
 
             <div class="form-group">
                 <label for="genero" style="color: white;">Gênero</label>
                 <input style="color: black;" type="text" id="genero" name="genero"
                        value="<?php echo htmlspecialchars($artista['genero'] ?? ''); ?>"
                        placeholder="Ex: Metroidvania, Roguelike e etc...">
-            </div>
+            </div><br>
 
             <div class="form-group">
                 <label for="pais" style="color: white;">País</label>
                 <input style="color: black;" type="text" id="pais" name="pais"
                        value="<?php echo htmlspecialchars($artista['pais'] ?? ''); ?>"
                        placeholder="Ex: Brasil, EUA…">
-            </div>
+            </div><br>
 
             <div class="form-group">
                 <label for="imagem" style="color: white;">Foto do Artista</label>
@@ -219,9 +219,10 @@ $artistas = $conn->query("SELECT * FROM artistas ORDER BY nome");
     <!-- -----------------------------------------------
          TABELA DE ARTISTAS CADASTRADOS
     ----------------------------------------------- -->
+    <div class="table-container">
     <h3>📋 Empresas Cadastradas</h3>
 
-    <div class="table-container">
+    
         <table>
             <thead style="background-color: rgba(0, 0, 0, 0.5);">
                 <tr style="background-color: white;">
