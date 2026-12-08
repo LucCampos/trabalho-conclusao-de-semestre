@@ -243,7 +243,7 @@ $artistas = $conn->query("SELECT * FROM artistas ORDER BY nome");
                                         style="color: white;" alt="<?php echo htmlspecialchars($row['nome']); ?>"
                                          class="table-thumbnail">
                                 <?php else: ?>
-                                    <div class="no-image">Sem<br>foto</div>
+                                    <div class="no-image" style="color: #000000;">Sem<br>foto</div>
                                 <?php endif; ?>
                             </td>
                             <td style="color: white;"><?php echo htmlspecialchars($row['nome']); ?></td>
